@@ -1,0 +1,5 @@
+# nvim-setup (turner-sys3) local ignores
+.vscode/
+coverage/
+lazy-lock.json
+.DS_Store
